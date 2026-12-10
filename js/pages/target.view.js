@@ -61,11 +61,11 @@ export async function render(campaigns) {
     v.removeAllModels();
     const m = v.addModel(pdb, 'pdb');
     const exp = new Map(structure.table.map(r => [`${r.chain}${r.number}`, r.exposure]));
-    const colour = a => {
+    const color = a => {
       const e = exp.get(`${a.chain}${a.resi}`);
       return e === undefined || e === null ? '#556' : e >= EXPOSED ? '#5fd4c9' : '#3a4c5c';
     };
-    m.setStyle({}, { cartoon: { colorfunc: colour } });
+    m.setStyle({}, { cartoon: { colorfunc: color } });
     v.setClickable({}, true, a => {
       const id = `${a.chain}${a.resi}`;
       picked = picked.includes(id) ? picked.filter(x => x !== id) : [...picked, id];

@@ -96,7 +96,7 @@ export async function render(campaigns) {
         show(state.i + 1);
       }, 350);
     };
-    $('legend').innerHTML = '<span>grey: target, chain A</span><span>teal: binder, chain B</span>';
+    $('legend').innerHTML = '<span>gray: target, chain A</span><span>teal: binder, chain B</span>';
     await show(0, true);
   }
 

@@ -28,7 +28,7 @@ export async function render(campaigns) {
     <div class="work wide">${[0, 1].map(s => `<div class="panel">
       <label class="field">Design <select id="pick${s}">${opts(Math.min(s, rows.length - 1))}</select></label>
       <div class="viewer-wrap" style="min-height:320px"><div class="viewer" id="cv${s}" style="min-height:300px"></div>
-        <div class="legend"><span>grey: target</span><span>binder coloured by pLDDT, blue is confident</span></div></div>
+        <div class="legend"><span>gray: target</span><span>binder colored by pLDDT, blue is confident</span></div></div>
       <div id="cd${s}"></div></div>`).join('')}</div>`;
 
   for (const s of [0, 1]) {

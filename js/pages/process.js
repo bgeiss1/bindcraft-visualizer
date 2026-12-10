@@ -60,7 +60,7 @@ function stages() {
     <tbody>${rows}
       <tr class="final"><th scope="row" class="mono">final</th><td class="mono">-</td><td class="mono">${final.plddt}</td><td class="mono">${final.iptm}</td><td>The last check before the sequence is redesigned.</td></tr>
     </tbody>
-    <caption>${total} optimisation steps in all, at BindCraft2's defaults. A campaign with autotune on adjusts the screen and refine lengths as it learns the target.</caption>
+    <caption>${total} optimization steps in all, at BindCraft2's defaults. A campaign with autotune on adjusts the screen and refine lengths as it learns the target.</caption>
   </table>`;
 }
 
